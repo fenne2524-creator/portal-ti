@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de TI — Manutenção e Conhecimento</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            margin: 0;
+            padding: 0;
+            color: #4a0033;
+        }
+        header {
+            background-color: rgba(255, 182, 193, 0.9);
+            padding: 20px;
+            text-align: center;
+            font-size: 2em;
+            font-weight: bold;
+            border-bottom: 5px solid #ff99cc;
+        }
+        nav {
+            background-color: rgba(255, 192, 203, 0.9);
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        nav button {
+            color: #800040;
+            background-color: #ffd6e8;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        nav button:hover {
+            background-color: #ffb6c1;
+            color: white;
+        }
+        section {
+            display: none;
+            background-color: rgba(255, 240, 245, 0.9);
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 900px;
+            border-radius: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            border-bottom: 3px solid #ff99cc;
+            padding-bottom: 5px;
+        }
+        footer {
+            background-color: rgba(255, 182, 193, 0.9);
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+            border-top: 5px solid #ff99cc;
+        }
+        #home {
+            display: block;
+            text-align: center;
+            font-size: 1.2em;
+        }
+    </style>
+    <script>
+        function mostrarSecao(id) {
+            document.querySelectorAll('section').forEach(secao => secao.style.display = 'none');
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+</head>
+<body>
+    <header>🌸 Portal de TI — Manutenção e Conhecimento 🌸</header>
+    <nav>
+        <button onclick="mostrarSecao('home')">🏠 Início</button>
+        <button onclick="mostrarSecao('videos')">📹 Vídeo-aulas</button>
+        <button onclick="mostrarSecao('apostilas')">📚 Apostilas</button>
+        <button onclick="mostrarSecao('info')">💻 Informações Técnicas</button>
+        <button onclick="mostrarSecao('bat')">⚙ Arquivos BAT</button>
+    </nav>
+
+    <section id="home">
+        <h2>Bem-vindo!</h2>
+        <p>Este portal foi criado para compartilhar conhecimentos técnicos da área de TI e disponibilizar ferramentas para manutenção e backup automáticos. Aqui você encontra materiais didáticos, tutoriais, scripts e dicas para melhorar seu aprendizado e otimizar a manutenção de computadores.</p>
+        <p>Utilize o menu acima para acessar vídeo-aulas, apostilas, informações técnicas e arquivos BAT prontos para uso.</p>
+        <p>Nenhum desses materias é de meu pertencimento</p>
+    </section>
+
+    <section id="videos">
+        <h2>📹 Vídeo-aulas</h2>
+        <ul>
+            <li><a href="https://www.youtube.com/watch?v=In5auxp51Xs&list=PLrhGs9QBzk74jE4AZDprI7ZV9c2qQ7QIZ" target="_blank">Manutenção Básica de Computadores</a></li>
+            <li><a href="https://www.youtube.com/watch?v=q0S75nKpmcw" target="_blank">Introdução às Redes de Computadores</a></li>
+            <li><a href="https://www.youtube.com/watch?v=cANhD0trz7E" target="_blank">Backup e Recuperação de Dados</a></li>
+            <li><a href="https://www.youtube.com/watch?v=hvJeA1JCyso" target="_blank">Formatação e Instalação do Windows</a></li>
+            <li><a href="https://www.youtube.com/watch?v=lg56iIs-OEc" target="_blank">Segurança e Proteção contra Vírus</a></li>
+        </ul>
+    </section>
+
+    <section id="apostilas">
+        <h2>📚 Apostilas</h2>
+        <ul>
+            <li><a href="https://drive.google.com/uc?export=download&id=1alj_gcDQsD2xnCpcYsXFnSPPX_LkCjah" target="_blank">Apostila de HTML</a></li>
+            <li><a href="https://drive.google.com/uc?export=download&id=1u0pkxVuciJn2IH_VZo5tKhRvh1W8kcKL" target="_blank">Tabela de Cores HTML</a></li>
+            <li><a href="https://drive.google.com/uc?export=download&id=1lxGqqcwPnqia7n9TuX5Xvwr9KFyHSahz" target="_blank">Administrador de Windows Server — Guia Completo 2025</a></li>
+        </ul>
+        <p>As apostilas apresentam conteúdo teórico e prático para ajudar no aprendizado e compreensão de diversos tópicos de TI.</p>
+    </section>
+
+    <section id="info">
+        <h2>💻 Informações Técnicas</h2>
+        <p>Nesta seção você encontrará dicas e tutoriais para manutenção preventiva, backup, segurança digital e formatação de sistemas.</p>
+        <ul>
+            <li>Como limpar arquivos temporários e caches para melhorar o desempenho.</li>
+            <li>Métodos de backup seguro em nuvem e dispositivos externos.</li>
+            <li>Boas práticas para proteger seu computador contra ameaças.</li>
+            <li>Passo a passo para formatação e instalação do Windows.</li>
+        </ul>
+    </section>
+
+    <section id="bat">
+        <h2>⚙ Arquivos BAT</h2>
+        <ul>
+            <li><a href="#">BackupUserData.bat — Faz backup automático da pasta de documentos</a></li>
+            <li><a href="#">CleanTemp.bat — Remove arquivos temporários e caches</a></li>
+            <li><a href="#">QuickDefenderScan.bat — Inicia uma varredura rápida de vírus</a></li>
+            <li><a href="#">FormatInstallWin.bat — Automatiza formatação e instalação do Windows</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        Criado por Natalha Beatriz — Atividade Escolar 🌺
+    </footer>
+</body>
+</html>
